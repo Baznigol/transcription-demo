@@ -1,0 +1,8 @@
+python-dotenv
+requests
+msal
+tenacity
+python-docx
+faster-whisper
+openai-whisper
+openai
